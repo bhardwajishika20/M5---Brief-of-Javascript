@@ -1,0 +1,229 @@
+<!--classes in JS-->
+<!--activity 1 purpose of this keyword-->
+
+        <h2>Let Keyword</h2>
+        <p>The <code>let</code> keyword is used to declare block-scoped variables. Variables declared with <code>let</code> can be reassigned but not redeclared within the same scope.</p>
+        <p><strong>Example:</strong> <code>let x = 10; x = 20;</code></p>
+    </div>
+
+    <div class="keyword">
+        <h2>Const Keyword</h2>
+        <p>The <code>const</code> keyword is used to declare block-scoped variables that cannot be reassigned. Variables declared with <code>const</code> must be initialized at the time of declaration.</p>
+        <p><strong>Example:</strong> <code>const y = 30; // y cannot be reassigned</code></p>
+    </div>
+    <div class="keyword">
+        <h2>Summary</h2>
+        <ul>
+            <li><code>let</code> allows reassignment but not redeclaration.</li>
+            <li><code>const</code> does not allow reassignment or redeclaration.</li>
+        </ul>
+    </div>
+    </body>
+
+<!--activity 2 JS class-->
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Classes</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        h1 {
+            color: #333;
+        }
+        .section {
+            margin-bottom: 15px;
+        }
+        .section h2 {
+            color: #555;
+        }
+        .section p {
+            margin: 5px 0;
+        }
+    </style>    
+</head>
+<body>
+    <h1>JavaScript Classes</h1>
+
+    <div class="section">
+        <h2>1. Defining a Class</h2>
+        <p>A class in JavaScript is defined using the <code>class</code> keyword followed by the class name and a pair of curly braces. Inside the class, you can define a constructor and methods.</p>
+        <p><strong>Example:</strong></p>
+        <pre><code>class Person {
+    constructor(name, age) {
+        this.name = name;
+        this.age = age;
+    }
+
+    greet() {
+        console.log(`Hello, my name is ${this.name} and I am ${this.age} years old.`);
+    }
+}
+</code></pre>
+    </div>
+
+    <div class="section">
+        <h2>2. Creating an Instance</h2>
+        <p>To create an instance of a class, use the <code>new</code> keyword followed by the class name and parentheses.</p>
+        <p><strong>Example:</strong></p>
+        <pre><code>const person1 = new Person('Alice', 30);
+person1.greet(); // Output: Hello, my name is Alice and I am 30 years old.
+</code></pre>
+    </div>
+
+    <div class="section">
+        <h2>3. Inheritance</h2>
+        <p>Classes can inherit from other classes using the <code>extends</code> keyword. The derived class can call the constructor of the base class using <code>super()</code>.</p>
+        <p><strong>Example:</strong></p>
+        <pre><code>class Student extends Person {
+    constructor(name, age, studentId) {
+        super(name, age);
+        this.studentId = studentId;
+    }
+
+    study() {
+        console.log(`${this.name} is studying.`);
+    }
+}
+</code></pre>
+    </div>  
+</body>
+</html>
+
+<!--activity 3 class inheritence-->
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conditional Statements in JavaScript</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        h1 {
+            color: #333;
+        }
+        .statement {
+            margin-bottom: 15px;
+        }
+        .statement h2 {
+            color: #555;
+        }
+        .statement p {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>Conditional Statements in JavaScript</h1>
+
+    <div class="statement">
+        <h2>1. If Statement</h2>
+        <p>The <code>if</code> statement executes a block of code if a specified condition is true.</p>
+        <p><strong>Example:</strong></p>
+        <pre><code>let age = 18;
+            if (age >= 18) {
+                console.log("You are an adult.");
+            }
+</code></pre>
+    </div>  
+    <div class="statement">
+        <h2>2. If...Else Statement</h2>
+        <p>The <code>if...else</code> statement executes one block of code if a condition is true, and another block if the condition is false.</p>
+        <p><strong>Example:</strong></p>
+        <pre><code>let age = 16;
+            if (age >= 18) {
+                console.log("You are an adult.");
+            } else {
+                console.log("You are a minor.");
+            }
+</code></pre>
+    </div>
+    <div class="statement">
+        <h2>3. Else If Statement</h2>
+        <p>The <code>else if</code> statement allows you to specify a new condition to test if the previous <code>if</code> condition was false.</p>
+        <p><strong>Example:</strong></p>
+        <pre><code>let score = 85;
+            if (score >= 90) {
+                console.log("Grade: A");
+            } else if (score >= 80) {
+                console.log("Grade: B");
+            } else {
+                console.log("Grade: C or below");
+            }
+</code></pre>
+    </div>
+</body>
+</html>
+
+<!--activity 4 static methods in class -->
+<!DOCTYPE html><html lang="en">         
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Static Methods in JavaScript Classes</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        h1 {
+            color: #333;
+        }
+        .section {
+            margin-bottom: 15px;
+        }
+        .section h2 {
+            color: #555;
+        }
+        .section p {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>Static Methods in JavaScript Classes</h1>
+
+    <div class="section">
+        <h2>1. Defining Static Methods</h2>
+        <p>Static methods are defined using the <code>static</code> keyword inside a class. They are called on the class itself, not on instances of the class.</p>
+        <p><strong>Example:</strong></p>
+        <pre><code>class MathUtils {
+    static add(a, b) {
+        return a + b;
+    }
+}
+</code></pre>
+    </div>
+
+    <div class="section">
+        <h2>2. Calling Static Methods</h2>
+        <p>To call a static method, use the class name followed by the method name.</p>
+        <p><strong>Example:</strong></p>
+        <pre><code>const sum = MathUtils.add(5, 10);
+console.log(sum); // Output: 15
+</code></pre>
+    </div>
+
+    <div class="section">
+        <h2>3. Use Cases for Static Methods</h2>
+        <p>Static methods are useful for utility functions that do not require any instance-specific data.</p>
+        <p><strong>Example:</strong></p>
+        <pre><code>class StringUtils {
+    static toUpperCase(str) {
+        return str.toUpperCase();
+    }
+}
+const upper = StringUtils.toUpperCase("hello");
+console.log(upper); // Output: HELLO
+</code></pre>
+    </div>
+</body>
+</html>
